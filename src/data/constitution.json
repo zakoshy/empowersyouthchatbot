@@ -1,0 +1,195 @@
+{
+    "group_name": "The Empowers Youth Group CBO",
+    "short_name": "EYG",
+    "country": "Kenya",
+    "constitution_version": "Draft v1.0",
+    "last_updated": "2025-01-01",
+    "definitions": {
+        "bank_account": "Refers to the bank account held in the name of The Empowers Youth Group CBO.",
+        "effective_date": "Refers to the time and date when this constitution comes into effect subject to its provisions.",
+        "the_cbo": "Refers to The Empowers Youth Group, a duly registered organization in the Republic of Kenya.",
+        "the_organization": "Refers to The Empowers Youth Group CBO.",
+        "youths": "Refers to all youths as defined in Article 260 of the Constitution of Kenya, including school-going students and pupils."
+    },
+    "name": {
+        "official_name": "The Empowers Youth Group CBO"
+    },
+    "objectives": [
+        "To empower youth, women, and people with disabilities economically.",
+        "To formulate projects that benefit the community.",
+        "To cooperate and assist projects and undertake capital investment programs.",
+        "To organize and carry out charity work for the less fortunate.",
+        "To advocate for environmental protection.",
+        "To educate the community on socio-economic and life skills activities.",
+        "To carry out income-generating projects for members."
+    ],
+    "powers_of_the_cbo": [
+        "Raise funds, conduct appeals, and accept subscriptions and donations.",
+        "Acquire, lease, or manage real and personal property for organizational use.",
+        "Organize meetings, training, workshops, seminars, and exhibitions.",
+        "Collaborate with organizations with similar objectives.",
+        "Hold and operate bank accounts in the organization’s name.",
+        "Carry out lawful activities necessary to achieve its objectives."
+    ],
+    "membership": {
+        "eligibility": {
+            "description": "Membership is open to youths in Kenya by birth, domicile, or permanent residence.",
+            "requirements": [
+                "Willingness to support the organization’s objectives",
+                "Good character",
+                "Known by at least five members of the organization",
+                "Payment of a non-refundable registration fee of Ksh 500"
+            ]
+        },
+        "rights": [
+            "Elect and be elected to organizational positions",
+            "Use organizational facilities and services",
+            "Receive statements of account",
+            "Access legitimate organizational information",
+            "Vote on matters in general meetings",
+            "Enjoy other rights provided by organizational rules"
+        ],
+        "obligations": [
+            "Observe and comply with the constitution and decisions of the organization",
+            "Pay contributions and other required payments",
+            "Support approved organizational projects"
+        ],
+        "cessation_of_membership": {
+            "conditions": [
+                "Death",
+                "Voluntary withdrawal",
+                "Failure to uphold regulations",
+                "Expulsion",
+                "Failure to pay contributions for six consecutive months"
+            ],
+            "withdrawal_rules": {
+                "notice_period_days": 60,
+                "liabilities": "Outstanding debts must be settled before any refunds are considered"
+            }
+        },
+        "suspension": {
+            "grounds": [
+                "Failure to comply with the constitution",
+                "Default in contributions",
+                "Criminal conviction",
+                "Actions detrimental to the organization",
+                "Other reasons approved by AGM or code of ethics"
+            ]
+        },
+        "restoration": {
+            "conditions": [
+                "Payment of outstanding dues",
+                "Approval by group members",
+                "Assurance of good conduct"
+            ]
+        }
+    },
+    "financial_management": {
+        "contributions": {
+            "registration_fee": 500,
+            "monthly_contribution": 200,
+            "deficit_funds_policy": "The committee may arrange for a fund drive or additional contributions to meet organizational demands."
+        },
+        "sources_of_funds": [
+            "Registration fees",
+            "Members’ contributions",
+            "Operational surplus",
+            "Donations and grants",
+            "Loans",
+            "Fines and penalties"
+        ],
+        "banking": {
+            "account_holding": "All funds shall be kept in the organization’s bank accounts.",
+            "signatories": [
+                "Chairperson",
+                "Secretary",
+                "Treasurer"
+            ],
+            "signing_rule": "Any two signatories may authorize transactions."
+        },
+        "refunds": {
+            "general_rule": "Membership withdrawal or expulsion does not exempt liabilities.",
+            "non_refundable": "Members are not entitled to refunds of contributions.",
+            "exception": "Loans or legally advanced funds may be refunded after debt deductions."
+        }
+    },
+    "member_support": {
+        "bereavement_support": {
+            "description": "Members are supported in the event of loss of an immediate family member.",
+            "mandatory_contribution": 300,
+            "non_payment_policy": "Amount is deducted from member’s share or stake."
+        }
+    },
+    "leadership_and_elections": {
+        "chairperson": {
+            "eligibility": "Registered member with good financial and attendance records.",
+            "duties": [
+                "Preside over meetings",
+                "Provide leadership unless prevented by valid cause"
+            ]
+        },
+        "secretary": {
+            "eligibility": "Same eligibility as chairperson.",
+            "duties": [
+                "Record correspondence",
+                "Read previous minutes",
+                "Maintain organizational records"
+            ]
+        },
+        "coordinator": {
+            "duties": [
+                "Coordinate organizational activities",
+                "Assist the secretary",
+                "Act as secretary in their absence"
+            ]
+        },
+        "treasurer": {
+            "duties": [
+                "Receive and disburse funds",
+                "Issue receipts",
+                "Maintain accurate books of accounts",
+                "Make records available for inspection"
+            ]
+        },
+        "elections": {
+            "agm_election": "Elections are to be held at the AGM.",
+            "election_majority_rule": "A member shall be elected by two-thirds majority.",
+            "term_duration_years": 2
+        }
+    },
+    "meetings": {
+        "member_meetings": {
+            "frequency": "Twice a month (virtual)",
+            "attendance_rules": {
+                "late_penalty": 100,
+                "absence_penalty": 500,
+                "three_consecutive_absences": "May lead to expulsion"
+            },
+            "special_meetings": "Chairperson may call meetings when necessary"
+        },
+        "agm": {
+            "frequency": "Once per year",
+            "purpose": [
+                "Presentation of financial statements",
+                "General organizational matters"
+            ]
+        }
+    },
+    "dissolution_and_transitional": {
+        "dissolution": "The organization can be dissolved by three-quarter majority agreement after organizational accounts are settled.",
+        "transitional_provisions": [
+            "The constitution comes into effect on the date of signing.",
+            "Committee under Part III commences duties once constitution is effective.",
+            "Contributions under Part V are to be made after constitution is effective.",
+            "Contributions made before effective date are considered as made after the effective date."
+        ]
+    },
+    "amendments": {
+        "instituting_amendment": "Any member may institute a claim for amendment to this constitution, submitted to the committee or at AGM.",
+        "procedure": [
+            "Executive deliberates and approves the claim.",
+            "Executive calls SGM or AGM for all members to discuss the amendment.",
+            "Amendment is valid only if supported by more than two-thirds of registered members."
+        ]
+    }
+}

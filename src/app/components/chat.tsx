@@ -1,64 +1,68 @@
 'use client'
 
-import { Input } from "@/components/ui/input"
-import { Button } from "@/components/ui/button"
-import { useChat } from "ai/react"
-import { useRef, useEffect } from 'react'
+import { useEffect, useRef } from 'react'
+import { useChat } from 'ai/react'
+import { Input } from '@/components/ui/input'
+import { Button } from '@/components/ui/button'
 
 export function Chat() {
+    const { messages, input, handleInputChange, handleSubmit, isLoading } =
+        useChat({
+            api: '/api/chat',
+            onError: (error) => {
+                console.error('Chat error:', error)
+            }
+        })
 
-    const { messages, input, handleInputChange, handleSubmit } = useChat({
-        api: 'api/ex4',
-        onError: (e) => {
-            console.log(e)
-        }
-    })
-    const chatParent = useRef<HTMLUListElement>(null)
+    const chatRef = useRef<HTMLUListElement>(null)
 
+    // Auto-scroll to latest message
     useEffect(() => {
-        const domNode = chatParent.current
-        if (domNode) {
-            domNode.scrollTop = domNode.scrollHeight
-        }
-    })
+        chatRef.current?.scrollTo({
+            top: chatRef.current.scrollHeight,
+            behavior: 'smooth'
+        })
+    }, [messages])
 
     return (
-        <main className="flex flex-col w-full h-screen max-h-dvh bg-background">
-
-            <header className="p-4 border-b w-full max-w-3xl mx-auto">
-                <h1 className="text-2xl font-bold">LangChain Chat</h1>
-            </header>
-
-            <section className="p-4">
-                <form onSubmit={handleSubmit} className="flex w-full max-w-3xl mx-auto items-center">
-                    <Input className="flex-1 min-h-[40px]" placeholder="Type your question here..." type="text" value={input} onChange={handleInputChange} />
-                    <Button className="ml-2" type="submit">
-                        Submit
-                    </Button>
-                </form>
-            </section>
-
-            <section className="container px-0 pb-10 flex flex-col flex-grow gap-4 mx-auto max-w-3xl">
-                <ul ref={chatParent} className="h-1 p-4 flex-grow bg-muted/50 rounded-lg overflow-y-auto flex flex-col gap-4">
-                    {messages.map((m, index) => (
-                        <div key={index}>
-                            {m.role === 'user' ? (
-                                <li key={m.id} className="flex flex-row">
-                                    <div className="rounded-xl p-4 bg-background shadow-md flex">
-                                        <p className="text-primary">{m.content}</p>
-                                    </div>
-                                </li>
-                            ) : (
-                                <li key={m.id} className="flex flex-row-reverse">
-                                    <div className="rounded-xl p-4 bg-background shadow-md flex w-3/4">
-                                        <p className="text-primary">{m.content}</p>
-                                    </div>
-                                </li>
-                            )}
+        <div className="flex flex-col h-full w-full">
+            {/* Messages */}
+            <ul
+                ref={chatRef}
+                className="flex flex-col gap-2 overflow-y-auto p-3 flex-1"
+            >
+                {messages.map((message) => (
+                    <li
+                        key={message.id}
+                        className={`flex ${message.role === 'user' ? 'justify-start' : 'justify-end'
+                            }`}
+                    >
+                        <div
+                            className={`max-w-[75%] rounded-xl p-3 shadow-md ${message.role === 'user' ? 'bg-gray-200' : 'bg-blue-100'
+                                }`}
+                        >
+                            <p className="text-sm leading-relaxed">{message.content}</p>
                         </div>
-                    ))}
-                </ul >
-            </section>
-        </main>
+                    </li>
+                ))}
+            </ul>
+
+            {/* Input */}
+            <form
+                onSubmit={handleSubmit}
+                className="flex gap-2 border-t p-2 items-center"
+            >
+                <Input
+                    value={input}
+                    onChange={handleInputChange}
+                    placeholder="Ask a question..."
+                    className="flex-1"
+                    disabled={isLoading}
+                />
+                <Button type="submit" disabled={isLoading}>
+                    {isLoading ? 'Thinking…' : 'Send'}
+                </Button>
+            </form>
+        </div>
     )
 }

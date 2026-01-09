@@ -1,7 +1,13 @@
-import { Chat } from "./components/chat";
+'use client'
 
-export const runtime = 'edge';
+import { ChatBubble } from './components/ChatBubble'  // <-- use { }
+
+export const runtime = 'edge'
 
 export default function Page() {
-  return <Chat />;
+  return (
+    <main className="relative min-h-screen bg-gray-100">
+      <ChatBubble />
+    </main>
+  )
 }
