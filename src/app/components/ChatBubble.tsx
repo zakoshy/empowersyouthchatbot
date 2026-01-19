@@ -13,19 +13,22 @@ export function ChatBubble() {
             {!isOpen && (
                 <button
                     onClick={() => setIsOpen(true)}
-                    className="fixed bottom-4 right-4 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-blue-600 text-white shadow-lg hover:bg-blue-700"
+                    className="fixed bottom-4 right-4 z-50 flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-full bg-blue-600 text-white shadow-lg hover:bg-blue-700 transition-colors"
                 >
-                    <FaComments size={24} />
+                    <FaComments size={20} className="sm:size-6" />
                 </button>
             )}
 
-            {/* Chat window */}
+            {/* Chat window - Responsive */}
             {isOpen && (
-                <div className="fixed bottom-4 right-4 z-50 h-[500px] w-96 rounded-xl bg-white shadow-xl flex flex-col overflow-hidden">
+                <div className="fixed inset-0 sm:inset-auto z-50 flex flex-col sm:bottom-4 sm:right-4 sm:h-[500px] sm:w-96 md:h-[600px] md:w-[450px] lg:w-96 rounded-none sm:rounded-xl bg-white shadow-xl overflow-hidden">
                     {/* Header */}
-                    <div className="flex items-center justify-between bg-yellow-800 p-3 text-white">
-                        <h2 className="text-lg font-bold">Empowers Youth Group Assistant</h2>
-                        <button onClick={() => setIsOpen(false)}>
+                    <div className="flex items-center justify-between bg-yellow-800 p-3 sm:p-4 text-white flex-shrink-0">
+                        <h2 className="text-base sm:text-lg font-bold truncate pr-2">Empowers Youth Group Assistant</h2>
+                        <button
+                            onClick={() => setIsOpen(false)}
+                            className="flex-shrink-0 hover:opacity-80 transition-opacity"
+                        >
                             <FaTimes size={18} />
                         </button>
                     </div>

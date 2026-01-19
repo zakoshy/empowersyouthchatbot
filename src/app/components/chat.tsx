@@ -29,7 +29,7 @@ export function Chat() {
             {/* Messages */}
             <ul
                 ref={chatRef}
-                className="flex flex-col gap-2 overflow-y-auto p-3 flex-1"
+                className="flex flex-col gap-2 sm:gap-3 overflow-y-auto p-3 sm:p-4 flex-1"
             >
                 {messages.map((message) => (
                     <li
@@ -38,10 +38,10 @@ export function Chat() {
                             }`}
                     >
                         <div
-                            className={`max-w-[75%] rounded-xl p-3 shadow-md ${message.role === 'user' ? 'bg-gray-200' : 'bg-blue-100'
+                            className={`max-w-[85%] sm:max-w-[75%] md:max-w-[70%] rounded-lg sm:rounded-xl p-2 sm:p-3 shadow-md ${message.role === 'user' ? 'bg-gray-200' : 'bg-blue-100'
                                 }`}
                         >
-                            <p className="text-sm leading-relaxed">{message.content}</p>
+                            <p className="text-xs sm:text-sm md:text-base leading-relaxed break-words">{message.content}</p>
                         </div>
                     </li>
                 ))}
@@ -50,17 +50,21 @@ export function Chat() {
             {/* Input */}
             <form
                 onSubmit={handleSubmit}
-                className="flex gap-2 border-t p-2 items-center"
+                className="flex gap-1 sm:gap-2 border-t p-2 sm:p-3 items-center flex-shrink-0"
             >
                 <Input
                     value={input}
                     onChange={handleInputChange}
-                    placeholder="Ask a question..."
-                    className="flex-1"
+                    placeholder="Ask..."
+                    className="flex-1 text-xs sm:text-sm"
                     disabled={isLoading}
                 />
-                <Button type="submit" disabled={isLoading}>
-                    {isLoading ? 'Thinking…' : 'Send'}
+                <Button
+                    type="submit"
+                    disabled={isLoading}
+                    className="text-xs sm:text-sm px-3 sm:px-4 py-1 sm:py-2 whitespace-nowrap"
+                >
+                    {isLoading ? '…' : 'Send'}
                 </Button>
             </form>
         </div>
