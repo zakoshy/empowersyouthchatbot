@@ -23,8 +23,8 @@ export function ChatBubble() {
             {isOpen && (
                 <div className="fixed inset-0 sm:inset-auto z-50 flex flex-col sm:bottom-4 sm:right-4 sm:h-[500px] sm:w-96 md:h-[600px] md:w-[450px] lg:w-96 rounded-none sm:rounded-xl bg-white shadow-xl overflow-hidden">
                     {/* Header */}
-                    <div className="flex items-center justify-between bg-yellow-800 p-3 sm:p-4 text-white flex-shrink-0">
-                        <h2 className="flex-1 text-base sm:text-lg font-bold pr-2 truncate">The Empowers Youth Group Assistant</h2>
+                    <div className="flex items-center justify-between bg-yellow-800 p-4 sm:p-4 text-white flex-shrink-0">
+                        <h2 className="flex-1 text-lg sm:text-lg font-bold pr-2">The Empowers Youth Group Assistant</h2>
                         <button
                             onClick={() => setIsOpen(false)}
                             className="flex-shrink-0 hover:opacity-80 transition-opacity"
